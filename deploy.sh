@@ -11,5 +11,5 @@ git switch main
 git pull --ff-only origin main
 
 node scripts/verify-static-site.mjs
-docker compose -f docker/docker-compose.yml up -d --build --force-recreate --remove-orphans
-docker compose -f docker/docker-compose.yml ps
+docker compose -p chillsharp-www -f docker/docker-compose.yml up -d --build --force-recreate
+docker compose -p chillsharp-www -f docker/docker-compose.yml ps

@@ -1,3 +1,5 @@
+name: chillsharp-www
+
 services:
   web:
     build:
